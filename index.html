@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ningwei Xia</title>
+<meta name="description" content="Ningwei Xia (夏宁尉), psychology student at Hiroshima University working on learning, attention and cognitive control.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231D2A40'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23F6F4EF'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Public+Sans:wght@400;500;600&family=Noto+Serif+SC:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, exact, a scholar's page with one beautiful plate.
+   IDEA: a printed monograph — the brain as a blue-ink lithograph on warm paper.
+   PICTURE: a mid-sagittal brain in blue ink, prefrontal cortex washed in brass.
+   COLOUR and TYPE: warm paper, Prussian-ink blue, one brass accent; Newsreader + Public Sans.
+   LAYOUT: academic structure (about, now, research, projects, publications, CV), wide air, one column of reading. */
+:root{color-scheme:light dark;
+--bg:light-dark(#F6F4EF,#0E1219);--card:light-dark(#FFFFFF,#151B25);--ink:light-dark(#1D2A40,#E7E4DC);
+--soft:light-dark(#4D5A6E,#A9B2C0);--line:light-dark(#DCD8CE,#273141);--blue:light-dark(#2B4A78,#9DB7DE);
+--brass:light-dark(#A0662A,#D9A866);--wash:light-dark(#ECEAE3,#121821)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--brass)}
+.w{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.nav b{font-family:Newsreader,serif;font-weight:500;font-size:20px}
+.nav nav{display:flex;gap:4px 22px;flex-wrap:wrap}
+.nav nav a{color:var(--soft);text-decoration:none;font-size:15px;padding:10px 0}
+.nav nav a:hover{color:var(--ink)}
+.nav nav a.on{color:var(--ink);box-shadow:inset 0 -2px var(--brass)}
+.view{display:none}.view:target,body:not(:has(.view:target)) #home{display:block}
+.view{min-height:calc(100vh - 140px)}
+.menu{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);cursor:pointer}
+@media(max-width:600px){.menu{display:flex}.nav .w{min-height:60px}.nav nav{display:none;flex-basis:100%;flex-direction:column;gap:0;padding-bottom:8px}.nav.open nav{display:flex}.nav nav a{padding:12px 0;border-top:1px solid var(--line);font-size:17px}.nav nav a.on{box-shadow:none;color:var(--brass)}}
+</style>
+<header class="nav"><div class="w"><b>Ningwei Xia</b>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sections"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h16M3 15h16"/></svg></button>
+<nav id="sections" aria-label="Sections"><a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#log">Log</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center;padding:clamp(28px,5vw,64px) 0 clamp(20px,3vw,36px)}
+.motto{margin:0;font-family:Newsreader,serif;font-style:italic;font-size:clamp(34px,3.9vw,56px);line-height:1.08;letter-spacing:-.01em}
+.motto span{display:block;white-space:nowrap}
+.motto .m1::after{content:"";display:block;width:56px;height:1.5px;background:var(--brass);margin:.32em 0 .3em .06em}
+.motto .m2{padding-left:1.1em;color:var(--soft)}
+.plate{margin:0 calc(-1*max(5vw,20px)) 0 -2vw}
+.plate img{display:block;width:100%;height:auto;animation:ink 1.6s .2s ease-out both}
+:root[data-theme=dark] .plate img{filter:invert(1) hue-rotate(180deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .plate img{filter:invert(1) hue-rotate(180deg)}}
+@keyframes ink{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;align-items:center;border-top:1px solid var(--ink);padding:40px 0 8px}
+.intro h1{font-size:clamp(48px,6vw,80px);letter-spacing:-.015em;line-height:.98}
+.cn{font-family:"Noto Serif SC",serif;letter-spacing:.08em;font-weight:500}
+.hi{margin:0;font-size:18px;max-width:48ch}
+
+.lead{font-family:Newsreader,serif;font-size:clamp(21px,2vw,25px);line-height:1.4;margin:16px 0 0;max-width:40ch}
+.lead em{color:var(--brass);font-style:normal}
+@media(max-width:820px){.hero,.intro{grid-template-columns:1fr}.plate{margin:0 calc(-1*max(5vw,20px));order:-1}.intro{align-items:start}}
+</style>
+<div class="view" id="home">
+<main class="w">
+<section class="hero" aria-label="Motto">
+<div><p class="motto"><span class="m1">Curiosity first.</span><span class="m2">Perfection later.</span></p></div>
+<figure class="plate"><img src="brain_ink.png" width="1160" height="876" alt="A mid-sagittal section of the human brain printed in blue ink, with the prefrontal cortex washed in brass"></figure>
+</section>
+<section class="intro" aria-labelledby="name">
+<div><h1 id="name">Ningwei Xia</h1></div>
+<div>
+<p class="hi">Hi, I'm Ningwei <span class="cn">夏宁尉</span>, or Neil if that's easier to say. I'm a psychology student working on learning and attention.</p>
+<p class="lead">I study how the mind decides what to attend to, and how that <em>control</em> shapes what we perceive, remember and learn.</p>
+</div>
+</section>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px;padding:clamp(48px,6vw,72px) 0 0}
+.lbl{font-family:"Public Sans",sans-serif;font-size:14px;font-weight:600;color:var(--soft);margin:0 0 14px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:12px 0;border-top:1px solid var(--line)}
+.item b{font-weight:500}
+.item time{color:var(--soft);font-size:15px;white-space:nowrap}
+.item span{grid-column:1/-1;color:var(--soft);font-size:15px}
+@media(max-width:700px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="facts" aria-label="Background">
+<div><h2 class="lbl">Education</h2>
+<div class="item"><b>Master's program in Psychology</b><time>2025 – present</time><span>Hiroshima University</span></div>
+<div class="item"><b>Research Student</b><time>2024 – 2025</time><span>Hiroshima University</span></div>
+<div class="item"><b>Bachelor of Arts</b><time>2019 – 2023</time><span>Chongqing University</span></div>
+</div>
+<div><h2 class="lbl">Positions</h2>
+<div class="item"><b>Research Assistant</b><time>2025 – present</time><span>Kambara Lab, Hiroshima University<br>Supervisor: Toshimune Kambara</span></div>
+<div class="item"><b>Research Intern (remote)</b><time>2026 – present</time><span>He Lab, Shenzhen University<br>Supervisor: Zhenhong He</span></div>
+</div>
+</section>
+
+<style>
+.kw{padding:clamp(48px,6vw,72px) 0 0}
+.kw p{margin:0;font-family:Newsreader,serif;font-size:clamp(20px,2vw,24px);line-height:1.6}
+.kw p span{color:var(--brass);padding:0 .15em}
+</style>
+<section class="kw" aria-labelledby="kw-h"><h2 class="lbl" id="kw-h">Keywords</h2>
+<p>Attention&nbsp;<span>·</span> Cognitive&nbsp;control&nbsp;<span>·</span> Inhibitory&nbsp;control&nbsp;<span>·</span> Working&nbsp;memory&nbsp;<span>·</span> Associative&nbsp;learning&nbsp;<span>·</span> Language&nbsp;learning&nbsp;<span>·</span> Conditioning&nbsp;<span>·</span> Representation&nbsp;<span>·</span> EEG&nbsp;<span>·</span> fMRI&nbsp;<span>·</span> MVPA&nbsp;<span>·</span> RSA</p>
+</section>
+
+<style>
+.news{padding:clamp(48px,6vw,72px) 0 clamp(64px,8vw,112px)}
+.news ol{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.news time{color:var(--brass);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:520px){.news li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="news" aria-labelledby="news-h"><h2 class="lbl" id="news-h">News</h2>
+<ol>
+<li><time datetime="2026-12-04">2026.12.04</time><span>Our paper on conditioning salty meaning in novel words has been accepted in <i>Learning and Motivation</i>.</span></li>
+<li><time datetime="2026-07-21">2026.07.21</time><span>Presented a poster at CogSci 2026 in Rio de Janeiro, Brazil.</span></li>
+<li><time datetime="2026-04-20">2026.04.20</time><span>Joined Alex Jiang's team. Looking forward to working together.</span></li>
+<li><time datetime="2026-02-04">2026.02.04</time><span>Joined Zhenhong He's group at Shenzhen University as a remote research intern.</span></li>
+</ol>
+</section>
+</main>
+</div>
+
+<style>
+.sec{padding:clamp(56px,7vw,96px) 0 0}
+.sh{border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:32px}
+.sh h2{font-size:clamp(32px,3.6vw,44px)}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.theme{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 24px}
+.theme svg{width:56px;height:56px;display:block;margin-bottom:18px}
+.theme h3{font-size:26px;margin-bottom:10px}
+.theme p{margin:0;color:var(--soft);font-size:16px}
+.sub{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap;margin:clamp(48px,5vw,64px) 0 0;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sub h3{font-size:26px}
+.sub p{margin:0;color:var(--soft);font-size:15px}
+.p{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.p .st{font-size:14px;color:var(--brass);font-weight:500}
+.p .yr{display:block;color:var(--soft);font-size:14px;font-weight:400;margin-top:2px}
+.p .yr+.yr{margin-top:6px;line-height:1.35}
+.p h4{font-family:Newsreader,serif;font-weight:500;font-size:clamp(22px,2vw,26px);line-height:1.15;margin:0 0 10px;text-wrap:balance}
+.p p{margin:0;color:var(--soft);max-width:70ch}
+.view>main>.sec:last-child{padding-bottom:clamp(56px,7vw,96px)}
+@media(max-width:860px){.themes{grid-template-columns:1fr}.p{grid-template-columns:1fr;gap:8px}}
+</style>
+<div class="view" id="research">
+<main class="w">
+<section class="sec" aria-labelledby="res-h">
+<div class="sh"><h2 id="res-h">Research</h2></div>
+<div class="themes">
+<article class="theme">
+<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="1.6"><rect x="6" y="16" width="18" height="24" rx="2" stroke="var(--blue)"/><rect x="32" y="16" width="18" height="24" rx="2" stroke="var(--line)"/><path d="M24 28h8" stroke="var(--brass)"/><circle cx="15" cy="28" r="4" stroke="var(--blue)"/></svg>
+<h3>Learning and meaning</h3>
+<p>How new words come to carry meaning through pictures, association and conditioning, and what working memory adds.</p>
+</article>
+<article class="theme">
+<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="1.6"><circle cx="18" cy="28" r="12" stroke="var(--line)"/><circle cx="38" cy="28" r="12" stroke="var(--blue)"/><circle cx="38" cy="28" r="3.5" fill="var(--brass)" stroke="none"/></svg>
+<h3>Attention switching</h3>
+<p>How attention picks one stream out of many, moves to another, and what is left of the old focus after a switch.</p>
+</article>
+<article class="theme">
+<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="1.6"><path d="M8 40h40" stroke="var(--line)"/><path d="M14 40c4-14 8-22 14-22s10 8 14 22" stroke="var(--blue)"/><circle cx="28" cy="12" r="4" fill="var(--brass)" stroke="none"/><path d="M28 16v6" stroke="var(--brass)"/></svg>
+<h3>Cognitive control and representation</h3>
+<p>How control states and inhibition reshape the brain's representations of what we see and hear.</p>
+</article>
+</div>
+
+<div class="sub"><h3>Projects</h3></div>
+<article class="p"><div class="st">Experiment preparation<span class="yr">2026 –</span><span class="yr">Kambara Lab<br>Hiroshima University</span></div>
+<div><h4>Auditory Attention Switching in Dichotic Listening</h4><p>A dichotic-listening task programmed in PsychoPy and tested with a 19-channel EEG system. The next experiment, now being preregistered, uses posterior alpha lateralization to test whether frequent switches weaken attention to the previously attended ear before the next cue.</p></div></article>
+<article class="p"><div class="st">Submitted<span class="yr">2025 –</span><span class="yr">Kambara Lab<br>Hiroshima University</span></div>
+<div><h4>Pictorial Superiority in Associative Learning of Spoken Chinese Words</h4><p>A preregistered experiment comparing pictures and Japanese translations as references for learning spoken Chinese words, with auditory working memory assessed alongside. Across three recognition tests, 52 native Japanese speakers recognized words learned with pictures more accurately than words learned with translations.</p></div></article>
+<article class="p"><div class="st">Manuscript in preparation<span class="yr">2026 –</span><span class="yr">He Lab<br>Shenzhen University</span></div>
+<div><h4>Cognitive Control of Sensory Representations</h4><p>An fMRI study of how control states change sensory responses. MVPA decodes control states from single-trial beta maps, RSA compares activity patterns across states, and gating indices derived from mean ROI activation and multivoxel patterns quantify the change.</p></div></article>
+<article class="p"><div class="st">Manuscript in preparation<span class="yr">2026 –</span><span class="yr">He Lab<br>Shenzhen University</span></div>
+<div><h4>Representational Geometry of Cognitive Control States</h4><p>Compares fMRI patterns on trials with no specified strategy to those seen when participants follow an instructed strategy, using MVPA and RSA, then KNN and topological data analysis to see which states neighbouring trials share and how trial patterns connect across states.</p></div></article>
+<article class="p"><div class="st">Review in preparation<span class="yr">2026 –</span><span class="yr">He Lab<br>Shenzhen University</span></div>
+<div><h4>Direct Inhibition Across the Lifespan</h4><p>A review that classifies 94 experimental conditions by task instructions, asks which designs can separate direct from competitive inhibition, and compares children, younger adults and older adults across instructions and preparation time.</p></div></article>
+</section>
+</main>
+</div>
+
+<style>
+.pub{display:grid;grid-template-columns:90px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pub b{font-family:Newsreader,serif;font-weight:500;font-size:22px;color:var(--brass)}
+.pub p{margin:0;max-width:75ch}
+.pub .me{font-weight:600}
+.note{margin:-20px 0 24px;color:var(--soft);font-size:14px}
+@media(max-width:600px){.pub{grid-template-columns:1fr;gap:4px}}
+</style>
+<div class="view" id="publications">
+<main class="w">
+<section class="sec" aria-labelledby="pub-h">
+<div class="sh"><h2 id="pub-h">Publications</h2></div>
+<p class="note">* Corresponding author · † Equal contribution</p>
+<div class="sub" style="margin-top:0"><h3>Journal articles</h3></div>
+<div class="pub"><b>2026</b><p><span class="me">Xia, N.*</span>, Yoshio, M., &amp; Kambara, T.* (accepted). Conditioning salty meaning in novel words: Evaluative change and contingency awareness. <i>Learning and Motivation.</i></p></div>
+<div class="pub"><b>2023</b><p>Shao, K.*<sup>†</sup>, &amp; <span class="me">Xia, N.<sup>†</sup></span> The impact of ChatGPT on the learning satisfaction of foreign language learners: A study. <i>Journal of Education, Humanities and Social Sciences, 24,</i> 216–221.</p></div>
+<div class="sub"><h3>Conference presentations</h3></div>
+<div class="pub"><b>2026</b><p><span class="me">Xia, N.</span>, Yoshio, M., &amp; Kambara, T. Can pseudowords become “salty”? Evidence from evaluative conditioning. <i>Proceedings of the Annual Meeting of the Cognitive Science Society, 48.</i> Poster, Rio de Janeiro, Brazil.</p></div>
+<div class="pub"><b>2026</b><p>Kobori, K. K., Yoshio, M., <span class="me">Xia, N.</span>, &amp; Kambara, T. Emotional valence and arousal of Japanese pseudowords with nasal phonemes. <i>KPA 2026, Korean Psychological Association,</i> August 2026, Seoul, South Korea.</p></div>
+</section>
+</main>
+</div>
+
+<style>
+.log{padding:clamp(56px,7vw,96px) 0}
+.ly{border-top:1px solid var(--ink)}
+.ly:last-of-type{border-bottom:1px solid var(--ink)}
+.sh+.ly{border-top:0}
+.ly summary{display:flex;align-items:baseline;gap:20px;padding:22px 0;cursor:pointer;list-style:none}
+.ly summary::-webkit-details-marker{display:none}
+.ly summary:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
+.ly h3{font-size:clamp(34px,3.4vw,44px);line-height:1;font-variant-numeric:oldstyle-nums;margin:0;min-width:168px}
+.ly .tog{margin-left:auto;align-self:center;position:relative;width:18px;height:18px;flex:none}
+.ly .tog::before,.ly .tog::after{content:"";position:absolute;left:0;top:50%;width:18px;height:1.5px;background:var(--brass);transition:transform .25s}
+.ly .tog::after{transform:rotate(90deg)}
+.ly[open] .tog::after{transform:rotate(0)}
+.ly summary:hover h3{color:var(--blue)}
+.ly ol{list-style:none;margin:-8px 0 0 188px;padding:0 0 24px}
+.ly li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+.ly li:first-child{border-top:0;padding-top:0}
+.ly time{color:var(--brass);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ly p{margin:0;max-width:68ch}
+.nb{white-space:nowrap}
+@media(max-width:700px){.ly h3{min-width:0}.ly ol{margin-left:0}}
+</style>
+<div class="view" id="log">
+<main class="w"><section class="log" aria-labelledby="log-h">
+<div class="sh"><h2 id="log-h">Log</h2></div>
+<details class="ly" open><summary><h3>2026</h3><span class="tog" aria-hidden="true"></span></summary><ol>
+<li><time>Dec 04</time><p>The <span class="nb">salty-words</span> paper was accepted in <i>Learning and Motivation</i>.</p></li>
+<li><time>Dec 01</time><p>Sent back the revised <span class="nb">salty-words</span> manuscript.</p></li>
+<li><time>Nov 11</time><p>Received a major revision for the <span class="nb">salty-words</span> paper.</p></li>
+<li><time>Nov 03</time><p>Submitted the Chinese <span class="nb">word-learning</span> paper to a third journal.</p></li>
+<li><time>Nov</time><p>Decided to redesign the <span class="nb">attention-switching</span> study.</p></li>
+<li><time>Oct 20</time><p>The Chinese <span class="nb">word-learning</span> paper was rejected after peer review.</p></li>
+<li><time>Oct 08</time><p>Started a literature review on direct inhibition across the lifespan.</p></li>
+<li><time>Sep 28</time><p>Submitted the <span class="nb">salty-words</span> paper to a new journal.</p></li>
+<li><time>Sep 16</time><p>Submitted the Chinese <span class="nb">word-learning</span> paper to a second journal.</p></li>
+<li><time>Sep 16</time><p>The <span class="nb">salty-words</span> paper was rejected after peer review.</p></li>
+<li><time>Sep 14</time><p>The Chinese <span class="nb">word-learning</span> paper was desk rejected.</p></li>
+<li><time>Sep 10</time><p>Submitted the Chinese <span class="nb">word-learning</span> paper for the first time.</p></li>
+<li><time>Sep</time><p>Started the project on the representational geometry of cognitive control states.</p></li>
+<li><time>Aug</time><p>Piloted the <span class="nb">attention-switching</span> task with labmates. It was too hard, with too many variables.</p></li>
+<li><time>Jul 21</time><p>Presented the <span class="nb">salty-words</span> study as a poster at CogSci 2026 in Rio de Janeiro.</p></li>
+<li><time>Jul</time><p>Submitted the <span class="nb">salty-words</span> paper for the first time.</p></li>
+<li><time>May</time><p>Started the project on cognitive control of sensory representations.</p></li>
+<li><time>May</time><p>Started thinking about attention switching between voices.</p></li>
+<li><time>Apr 20</time><p>Joined Alex Jiang’s team.</p></li>
+<li><time>Mar 29</time><p>Estimated <span class="nb">single-trial</span> betas for the first time.</p></li>
+<li><time>Mar 03</time><p>First attempt at preprocessing 7T fMRI data.</p></li>
+<li><time>Feb 08</time><p>First try at fMRI preprocessing, on one participant’s data.</p></li>
+<li><time>Feb 04</time><p>Joined Zhenhong He’s group at Shenzhen University as a remote research intern.</p></li>
+</ol></details>
+<details class="ly"><summary><h3>2025</h3><span class="tog" aria-hidden="true"></span></summary><ol>
+<li><time>Dec 26</time><p>Finished data collection for the Chinese <span class="nb">word-learning</span> study.</p></li>
+<li><time>Dec 22</time><p>Preregistered the Chinese <span class="nb">word-learning</span> study on OSF.</p></li>
+<li><time>Oct 15</time><p>Finished a second wave of data for the <span class="nb">salty-words</span> study. Same result as the first.</p></li>
+<li><time>Oct</time><p>Started the Chinese <span class="nb">word-learning</span> project.</p></li>
+<li><time>Aug</time><p>Became a research assistant in the Kambara Lab.</p></li>
+<li><time>Jul 29</time><p>Finished the first wave of data for the <span class="nb">salty-words</span> study.</p></li>
+<li><time>Jul 18</time><p>Finished the <span class="nb">stimulus-norming</span> survey for the <span class="nb">salty-words</span> study.</p></li>
+<li><time>Jul 15</time><p>Preregistered the <span class="nb">salty-words</span> study on OSF.</p></li>
+<li><time>Apr</time><p>Started my master’s program at Hiroshima University.</p></li>
+</ol></details>
+<details class="ly"><summary><h3>2024</h3><span class="tog" aria-hidden="true"></span></summary><ol>
+<li><time>Oct</time><p>Started the <span class="nb">salty-words</span> project.</p></li>
+<li><time>Oct</time><p>Joined the Kambara Lab as a research student.</p></li>
+</ol></details>
+</section></main>
+</div>
+
+<style>
+.ct{padding:clamp(56px,7vw,96px) 0}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px 56px;align-items:start}
+.ct dl{margin:0}
+.ct dl>div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.ct dt{color:var(--soft);font-size:15px;padding-top:2px}
+.ct dd{margin:0}
+.ct dd small{display:block;color:var(--soft);font-size:15px}
+.ct .mails span{display:block;font-family:Newsreader,serif;font-size:clamp(21px,2.2vw,26px);line-height:1.35;font-variant-numeric:oldstyle-nums}
+.me-fig{margin:0;position:relative}
+.me-fig img{display:block;width:100%;height:auto}
+:root[data-theme=dark] .me-fig img{background:#F6EFE6;border-radius:50%}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .me-fig img{background:#F6EFE6;border-radius:50%}}
+.me-fig figcaption{display:flex;align-items:flex-end;gap:8px;margin:-6px 0 0 40px;color:var(--soft);font-family:Newsreader,serif;font-style:italic;font-size:19px;line-height:1.25}
+.me-fig svg{width:72px;height:51px;flex:none;color:var(--brass);transform:translateY(-2px)}
+.foot{padding:20px 0 36px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+.foot .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr}.me-fig{max-width:300px}}
+@media(max-width:520px){.ct dl>div{grid-template-columns:96px minmax(0,1fr)}}
+</style>
+<div class="view" id="contact">
+<main class="w"><section class="ct" aria-labelledby="ct-h">
+<div class="sh"><h2 id="ct-h">Contact</h2></div>
+<div class="cgrid">
+<div>
+<dl>
+<div><dt>Email</dt><dd class="mails"><span>ningweixia.res [at] gmail.com</span><span>m255917 [at] hiroshima-u.ac.jp</span></dd></div>
+<div><dt>Advisor</dt><dd><a href="https://sites.google.com/view/psychling">Toshimune Kambara</a><small>Hiroshima University</small></dd></div>
+<div><dt>Collaborator</dt><dd><a href="https://alexjiangzhe.com">Alex Jiang</a></dd></div>
+<div><dt>Profiles</dt><dd><a href="https://osf.io/ynzfk/">OSF</a> · <a href="https://orcid.org/0009-0008-0303-7286">ORCID</a></dd></div>
+<div><dt>Languages</dt><dd>Chinese · English · Japanese</dd></div>
+<div><dt>Based in</dt><dd>Higashi-Hiroshima, Japan</dd></div>
+</dl>
+</div>
+<figure class="me-fig">
+<img src="portrait.png" width="720" height="720" alt="A pencil sketch portrait of a young man with curly hair, glasses and a blue jacket">
+<figcaption><svg viewBox="0 0 90 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M84 52c-26 6-52 2-64-14C14 28 14 16 16 5"/><path d="M8 14l8-10 8 9"/></svg><span>Me, on a good hair day.</span></figcaption>
+</figure>
+</div>
+</section></main>
+</div>
+<footer class="foot"><div class="w"><span>© 2026 Ningwei Xia</span></div></footer>
+<script>
+{const views=['home','research','publications','log','contact'];
+const nav=document.querySelectorAll('.nav nav a');
+const show=()=>{const h=location.hash.slice(1);const v=views.includes(h)?h:(document.getElementById(h)?.closest('.view')?.id||'home');
+nav.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));
+if(views.includes(h)||!h)window.scrollTo(0,0);document.title=v==='home'?'Ningwei Xia':'Ningwei Xia · '+v[0].toUpperCase()+v.slice(1)};
+addEventListener('hashchange',()=>{show();hd.classList.remove('open');mb.setAttribute('aria-expanded','false')});
+const hd=document.querySelector('.nav'),mb=document.querySelector('.menu');
+mb.addEventListener('click',()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',String(o))});
+show();}
+</script>
+</body>
+</html>
